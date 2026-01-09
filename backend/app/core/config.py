@@ -9,4 +9,11 @@ class Settings(BaseSettings):
     ACCESS_TOKEN_MINUTES: int = 60
     REFRESH_TOKEN_DAYS: int = 7
 
+    # SMTP Settings (Email)
+    SMTP_SERVER: str = "smtp.gmail.com"
+    SMTP_PORT: int = 587
+    SMTP_USER: str
+    SMTP_PASSWORD: str
+    EMAILS_FROM_NAME: str = "Gestion Absence AI"
+
 settings = Settings()
