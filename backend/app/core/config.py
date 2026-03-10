@@ -15,5 +15,6 @@ class Settings(BaseSettings):
     SMTP_USER: str
     SMTP_PASSWORD: str
     EMAILS_FROM_NAME: str = "Gestion Absence AI"
+    GEMINI_API_KEY: str
 
 settings = Settings()
